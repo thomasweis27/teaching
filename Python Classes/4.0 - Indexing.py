@@ -11,7 +11,7 @@ print(sentence[8:16])
 
 sentence = "I eat apples everyday"
 #try just printing one word "everyday"
-print(sentence[])
+# print(sentence[ ])  <- challenge: fill in the index to print "everyday"
 
 example1 = "The sky is blue and cloudy. What color is the sky?"
 #answer = The sky is blue

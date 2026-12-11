@@ -22,8 +22,8 @@ while True:
     newPet = input("What pet do you want to add? ")
     newNumber = int(input("What is the stock of this pet?"))
     pets[newPet] = newNumber
-      if newNumber <= 0:
-        print("Invalid number!")
+    if newNumber <= 0:
+      print("Invalid number!")
     print("You currently have", pets)
   elif menu == 3:
     print(pets)

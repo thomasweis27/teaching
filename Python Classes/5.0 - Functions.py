@@ -1,4 +1,4 @@
-Python Classesdef ikeaHello():
+def ikeaHello():
   print("Welcome to Ikea!")
 
 #==========================================
